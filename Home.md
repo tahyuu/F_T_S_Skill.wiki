@@ -22,3 +22,7 @@ key
 other version
     Home        
     4BA9-0D54-214A-C938
+### CentOS7 Install device
+We can use win32diskimager from https://sourceforge.net/projects/win32diskimager/ to flash the Image to USB.
+
+the UltralSO and Universal-USB-Installer-1.9.8.0 not good for centos7 install key 
