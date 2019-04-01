@@ -26,3 +26,7 @@ other version
 We can use win32diskimager from https://sourceforge.net/projects/win32diskimager/ to flash the Image to USB.
 
 the UltralSO and Universal-USB-Installer-1.9.8.0 not good for centos7 install key 
+
+
+### to install the Winwdow to GO.
+ Use WinToUSB(hasleo) WinToUSB
