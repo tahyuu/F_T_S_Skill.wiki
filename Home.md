@@ -30,3 +30,4 @@ the UltralSO and Universal-USB-Installer-1.9.8.0 not good for centos7 install ke
 
 ### to install the Winwdow to GO.
  Use WinToUSB(hasleo) WinToUSB
+ 安装网络版驱动人生
